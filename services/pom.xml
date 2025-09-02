@@ -11,34 +11,4 @@
 
     <artifactId>services</artifactId>
 
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-antrun-plugin</artifactId>
-                <version>3.1.0</version>
-                <executions>
-                    <execution>
-                        <id>generate-resources</id>
-                        <phase>generate-resources</phase>
-<!--                        <phase>generate-sources</phase>-->
-                        <goals>
-                            <goal>run</goal>
-                        </goals>
-                        <configuration>
-                            <target>
-                                <echo file="${generated_resource_directory}/Sample.properties" >
-                                    greeting=Hello
-                                </echo>
-                                <echo file="${generated_resource_directory}/Sample_de.properties" >
-                                    greeting=Hallo
-                                </echo>
-                            </target>
-                        </configuration>
-                    </execution>
-                </executions>
-            </plugin>
-        </plugins>
-    </build>
-
 </project>
